@@ -5,8 +5,8 @@
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon app.js",
-    "build:static": "node scripts/build-static.js"
+    "start": "node init && nodemon app.js",
+    "build:static": "node init && node scripts/build-static.js"
   },
   "author": "Muhammad Wasif",
   "license": "ISC",
